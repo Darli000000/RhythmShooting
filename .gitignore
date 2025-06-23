@@ -1,0 +1,93 @@
+# ============
+# Unity
+# ============
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Mm]emoryCapture/
+/[Aa]ssets/[Ss]treamingAssets/
+/[Uu]serSettings.json
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.csproj.meta
+*.unityproj.meta
+*.sln.meta
+*.suo.meta
+*.user.meta
+*.userprefs.meta
+*.tmp.meta
+
+# Unity3D Generated File On Crash Reports
+sysinfo.txt
+
+# Unity3D auto generated android project
+[Ap]ackages/com.unity.multi-platform-build/Builds/
+
+# Unity3D iOS build files
+[Ll]ibrary/iossysinfo.txt
+
+# Unity3D crash handler log
+crash.log
+
+# Unity3D Editor log
+Editor.log
+
+# Unity3D Diagnostic data
+Diagnostic.data/
+
+# Unity3Domygameservice Open Game Panel binary
+OpenGamePanelBinary
+
+# ============
+# Visual Studio
+# ============
+# Visual Studio 2015, 2017, 2019, 2022
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 2015, 2017, 2019, 2022 cache directory
+.vs/
+*.vcxproj.cache
+
+# Visual Studio 2017 auto generated files
+GenerateResource pymysql - LastRun
+
+# Visual Studio 2017 auto generated files
+NativeCode_generation.xml
+
+# CMake
+CMakeFiles/
+!CMakeFiles/TargetDirectories.txt
+CMakeScripts/
+CMakeTmp/
+cmake_install.cmake
+CMakeCache.txt
+
+# ============
+# Temporary files that may be created if a build fails
+# ============
+*.ilk
+*.log
+
+# ============
+# Memory capture files
+# ============
+*.memories
+
+# ============
+# Package Manager
+# ============
+/packages/
+/.package-lock.json
+/pnpm-lock.yaml
+/yarn.lock
+
+# ============
+# npm
+# ============
+node_modules/
