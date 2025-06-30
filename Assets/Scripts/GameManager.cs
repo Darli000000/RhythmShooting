@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+public delegate void OnMusic();
+
 public class GameManager : MonoBehaviour
 {
 
@@ -9,6 +11,8 @@ public class GameManager : MonoBehaviour
 
     // 游戏状态控制
     private bool gameStarted = false;
+
+    public static event OnMusic OnMusicAction;
 
 
 
@@ -39,6 +43,18 @@ public class GameManager : MonoBehaviour
     {
         InitializeGame();
 
+    }
+
+    /// <summary>
+    /// Function meant to be called from a Callback function. This will push all RhythmActions scripts subscribed to the OnMusicAction OnMusic type Event. 
+    /// </summary>
+    public static void PushRhythmAction()
+    {
+        // If nothing is subscribed to it, don't call. 
+        if (OnMusicAction != null)
+        {
+            OnMusicAction();
+        }
     }
 
     // 初始化游戏流程，启动必要的系统

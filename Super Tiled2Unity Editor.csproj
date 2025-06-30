@@ -20,7 +20,7 @@
   </PropertyGroup>
   <PropertyGroup>
     <NoWarn>0169;USG0001</NoWarn>
-    <DefineConstants>UNITY_2022_3_62;UNITY_2022_3;UNITY_2022;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION;ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT;ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY;ENABLE_MONO;NET_4_6;NET_UNITY_4_8;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_EDITOR_ONLY_COMPILATION</DefineConstants>
+    <DefineConstants>UNITY_2022_3_62;UNITY_2022_3;UNITY_2022;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION;ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT;ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY;ENABLE_MONO;NET_4_6;NET_UNITY_4_8;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;WWISE_ADDRESSABLES_POST_2023;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_EDITOR_ONLY_COMPILATION</DefineConstants>
     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
@@ -60,32 +60,14 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.62f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperGroupLayerLoader.cs">
-      <Link>Editor\Loaders\SuperGroupLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Helpers\UniqueNameifier.cs">
-      <Link>Editor\Helpers\UniqueNameifier.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\SuperImporterEditor.cs">
       <Link>Editor\Importers\SuperImporterEditor.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\CustomEditors\SuperColliderComponentEditor.cs">
       <Link>Editor\CustomEditors\SuperColliderComponentEditor.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\SortingMode.cs">
-      <Link>Editor\SortingMode.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\SuperLayerExtensions.cs">
-      <Link>Editor\Extensions\SuperLayerExtensions.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\CustomImporters\CustomTmxImporter.cs">
       <Link>Editor\CustomImporters\CustomTmxImporter.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Geom.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Geom.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Mesh.cs">
       <Link>Editor\ThirdParty\LibTessDotNet\Mesh.cs</Link>
@@ -93,29 +75,11 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetMap.cs">
       <Link>Editor\AssetTypes\SuperAssetMap.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\CollisionClipper.cs">
-      <Link>Editor\Collision\CollisionClipper.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\TilePolygonCollection.cs">
-      <Link>Editor\Collision\TilePolygonCollection.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Helpers\NamedColors.cs">
       <Link>Editor\Helpers\NamedColors.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Settings\TypePrefabReplacement.cs">
-      <Link>Editor\Settings\TypePrefabReplacement.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperTileLayerLoader.cs">
-      <Link>Editor\Loaders\SuperTileLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\clipper.cs">
-      <Link>Editor\ThirdParty\clipper.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\CustomEditors\SuperMapEditor.cs">
       <Link>Editor\CustomEditors\SuperMapEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\CollisionClipperKey.cs">
-      <Link>Editor\Collision\CollisionClipperKey.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\DrawOrder.cs">
       <Link>Editor\DrawOrder.cs</Link>
@@ -123,26 +87,11 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\WorldAssetImporter.cs">
       <Link>Editor\Importers\WorldAssetImporter.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.cs">
-      <Link>Editor\Importers\TmxAssetImporter.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TilesetAtlasImporter.cs">
-      <Link>Editor\Importers\TilesetAtlasImporter.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolver.cs">
       <Link>Editor\Loaders\Tileset\TilesetAssetResolver.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\AppDomainExtensions.cs">
-      <Link>Editor\Extensions\AppDomainExtensions.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\ImporterConstants.cs">
       <Link>Editor\Importers\ImporterConstants.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Sweep.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Sweep.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolygonEdge.cs">
-      <Link>Editor\Collision\Geometry\PolygonEdge.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\SuperTileExtensions.cs">
       <Link>Editor\Extensions\SuperTileExtensions.cs</Link>
@@ -153,23 +102,11 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\MultiValueDictionary.cs">
       <Link>Editor\ThirdParty\MultiValueDictionary.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetSettings.cs">
-      <Link>Editor\AssetTypes\SuperAssetSettings.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperLayerLoader.cs">
       <Link>Editor\Loaders\SuperLayerLoader.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporterEditor.cs">
-      <Link>Editor\Importers\TmxAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperImageLayerLoader.cs">
-      <Link>Editor\Loaders\SuperImageLayerLoader.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Tiles\BadTileSpriteProvider.cs">
       <Link>Editor\Tiles\BadTileSpriteProvider.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\GUI\GuiScopedIndent.cs">
-      <Link>Editor\GUI\GuiScopedIndent.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\LayerSorterHelper.cs">
       <Link>Editor\Importers\LayerSorterHelper.cs</Link>
@@ -186,15 +123,6 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\WorldAssetImporterEditor.cs">
       <Link>Editor\Importers\WorldAssetImporterEditor.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TiledAssetImporterEditor.cs">
-      <Link>Editor\Importers\TiledAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Settings\ST2USettingsProvider.cs">
-      <Link>Editor\Settings\ST2USettingsProvider.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\SuperImporter.cs">
-      <Link>Editor\Importers\SuperImporter.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Config\SuperTiled2Unity_Config.cs">
       <Link>Editor\Config\SuperTiled2Unity_Config.cs</Link>
     </Compile>
@@ -203,9 +131,6 @@
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\StreamExtensions.cs">
       <Link>Editor\Extensions\StreamExtensions.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\StringExtensions.cs">
-      <Link>Editor\Extensions\StringExtensions.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\XmlExtensions.cs">
       <Link>Editor\Extensions\XmlExtensions.cs</Link>
@@ -222,20 +147,8 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\PriorityQueue.cs">
       <Link>Editor\ThirdParty\LibTessDotNet\PriorityQueue.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Attributes\AutoCustomTmxImporterAttribute.cs">
-      <Link>Editor\Attributes\AutoCustomTmxImporterAttribute.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Postprocessors\TiledAssetDependencies.cs">
       <Link>Editor\Postprocessors\TiledAssetDependencies.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\TilePolygon.cs">
-      <Link>Editor\Collision\TilePolygon.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\GlobalTileDatabase.cs">
-      <Link>Editor\GlobalTileDatabase.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Settings\CustomPropertiesWindow.cs">
-      <Link>Editor\Settings\CustomPropertiesWindow.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\ByteExtensions.cs">
       <Link>Editor\Extensions\ByteExtensions.cs</Link>
@@ -246,20 +159,188 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Exceptions\CustomImporterException.cs">
       <Link>Editor\Exceptions\CustomImporterException.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\RendererSorter.cs">
-      <Link>Editor\Importers\RendererSorter.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Math\PolygonUtils.cs">
       <Link>Editor\Math\PolygonUtils.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TiledAssetImporter.cs">
+      <Link>Editor\Importers\TiledAssetImporter.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\Math.cs">
+      <Link>Editor\Collision\Geometry\Math.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Dict.cs">
+      <Link>Editor\ThirdParty\LibTessDotNet\Dict.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Tess.cs">
+      <Link>Editor\ThirdParty\LibTessDotNet\Tess.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Tiles\BadTileTextures.cs">
+      <Link>Editor\Tiles\BadTileTextures.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\LayerIgnoreMode.cs">
+      <Link>Editor\LayerIgnoreMode.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\CustomPropertyLoader.cs">
+      <Link>Editor\Loaders\CustomPropertyLoader.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs">
+      <Link>Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\DataEncoding.cs">
+      <Link>Editor\DataEncoding.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetTileset.cs">
+      <Link>Editor\AssetTypes\SuperAssetTileset.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\GUI\GuiScopedBackgroundColor.cs">
+      <Link>Editor\GUI\GuiScopedBackgroundColor.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\MeshUtils.cs">
+      <Link>Editor\ThirdParty\LibTessDotNet\MeshUtils.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.TileLayer.cs">
+      <Link>Editor\Importers\TmxAssetImporter.TileLayer.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetWorld.cs">
+      <Link>Editor\AssetTypes\SuperAssetWorld.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Windows\RecursiveAssetDependencyTracker.cs">
+      <Link>Editor\Windows\RecursiveAssetDependencyTracker.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Path\ChDir.cs">
+      <Link>Editor\Path\ChDir.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetLoader.cs">
+      <Link>Editor\Loaders\Tileset\TilesetLoader.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs">
+      <Link>Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs">
+      <Link>Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverError.cs">
+      <Link>Editor\Loaders\Tileset\TilesetAssetResolverError.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.ObjectLayer.cs">
+      <Link>Editor\Importers\TmxAssetImporter.ObjectLayer.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs">
+      <Link>Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolygonEdgeGroup.cs">
+      <Link>Editor\Collision\Geometry\PolygonEdgeGroup.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\StringConstants.cs">
+      <Link>Editor\StringConstants.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\RectUtil.cs">
+      <Link>Editor\Extensions\RectUtil.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetTemplate.cs">
+      <Link>Editor\AssetTypes\SuperAssetTemplate.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Errors\ImportErrorsEditor.cs">
+      <Link>Editor\Errors\ImportErrorsEditor.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.ImageLayer.cs">
+      <Link>Editor\Importers\TmxAssetImporter.ImageLayer.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs">
+      <Link>Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperGroupLayerLoader.cs">
+      <Link>Editor\Loaders\SuperGroupLayerLoader.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Helpers\UniqueNameifier.cs">
+      <Link>Editor\Helpers\UniqueNameifier.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\SortingMode.cs">
+      <Link>Editor\SortingMode.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\SuperLayerExtensions.cs">
+      <Link>Editor\Extensions\SuperLayerExtensions.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Geom.cs">
+      <Link>Editor\ThirdParty\LibTessDotNet\Geom.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\CollisionClipper.cs">
+      <Link>Editor\Collision\CollisionClipper.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\TilePolygonCollection.cs">
+      <Link>Editor\Collision\TilePolygonCollection.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Settings\TypePrefabReplacement.cs">
+      <Link>Editor\Settings\TypePrefabReplacement.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperTileLayerLoader.cs">
+      <Link>Editor\Loaders\SuperTileLayerLoader.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\clipper.cs">
+      <Link>Editor\ThirdParty\clipper.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\CollisionClipperKey.cs">
+      <Link>Editor\Collision\CollisionClipperKey.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.cs">
+      <Link>Editor\Importers\TmxAssetImporter.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TilesetAtlasImporter.cs">
+      <Link>Editor\Importers\TilesetAtlasImporter.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\AppDomainExtensions.cs">
+      <Link>Editor\Extensions\AppDomainExtensions.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Sweep.cs">
+      <Link>Editor\ThirdParty\LibTessDotNet\Sweep.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolygonEdge.cs">
+      <Link>Editor\Collision\Geometry\PolygonEdge.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetSettings.cs">
+      <Link>Editor\AssetTypes\SuperAssetSettings.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporterEditor.cs">
+      <Link>Editor\Importers\TmxAssetImporterEditor.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperImageLayerLoader.cs">
+      <Link>Editor\Loaders\SuperImageLayerLoader.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\GUI\GuiScopedIndent.cs">
+      <Link>Editor\GUI\GuiScopedIndent.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TiledAssetImporterEditor.cs">
+      <Link>Editor\Importers\TiledAssetImporterEditor.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Settings\ST2USettingsProvider.cs">
+      <Link>Editor\Settings\ST2USettingsProvider.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\SuperImporter.cs">
+      <Link>Editor\Importers\SuperImporter.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\StringExtensions.cs">
+      <Link>Editor\Extensions\StringExtensions.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Attributes\AutoCustomTmxImporterAttribute.cs">
+      <Link>Editor\Attributes\AutoCustomTmxImporterAttribute.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\TilePolygon.cs">
+      <Link>Editor\Collision\TilePolygon.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\GlobalTileDatabase.cs">
+      <Link>Editor\GlobalTileDatabase.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Settings\CustomPropertiesWindow.cs">
+      <Link>Editor\Settings\CustomPropertiesWindow.cs</Link>
+    </Compile>
+    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\RendererSorter.cs">
+      <Link>Editor\Importers\RendererSorter.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\CollisionBuilder.cs">
       <Link>Editor\Collision\CollisionBuilder.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAsset.cs">
       <Link>Editor\AssetTypes\SuperAsset.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TiledAssetImporter.cs">
-      <Link>Editor\Importers\TiledAssetImporter.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AnimationBuilder.cs">
       <Link>Editor\AnimationBuilder.cs</Link>
@@ -279,50 +360,14 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\CompositionPolygon.cs">
       <Link>Editor\Collision\Geometry\CompositionPolygon.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\Math.cs">
-      <Link>Editor\Collision\Geometry\Math.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Dict.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Dict.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Icons\SuperIcons.cs">
       <Link>Editor\Icons\SuperIcons.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Tess.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Tess.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Tiles\BadTileTextures.cs">
-      <Link>Editor\Tiles\BadTileTextures.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\CompositeCollider2DExtensions.cs">
       <Link>Editor\Extensions\CompositeCollider2DExtensions.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\LayerIgnoreMode.cs">
-      <Link>Editor\LayerIgnoreMode.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\CustomPropertyLoader.cs">
-      <Link>Editor\Loaders\CustomPropertyLoader.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TxAssetImporterEditor.cs">
       <Link>Editor\Importers\TxAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\DataEncoding.cs">
-      <Link>Editor\DataEncoding.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetTileset.cs">
-      <Link>Editor\AssetTypes\SuperAssetTileset.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\GUI\GuiScopedBackgroundColor.cs">
-      <Link>Editor\GUI\GuiScopedBackgroundColor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\MeshUtils.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\MeshUtils.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.TileLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.TileLayer.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\ObjectTemplate.cs">
       <Link>Editor\ObjectTemplate.cs</Link>
@@ -333,29 +378,11 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetPath.cs">
       <Link>Editor\AssetPath.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetWorld.cs">
-      <Link>Editor\AssetTypes\SuperAssetWorld.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\Triangulator.cs">
       <Link>Editor\Collision\Geometry\Triangulator.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Windows\RecursiveAssetDependencyTracker.cs">
-      <Link>Editor\Windows\RecursiveAssetDependencyTracker.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TsxAssetImporterEditor.cs">
       <Link>Editor\Importers\TsxAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Path\ChDir.cs">
-      <Link>Editor\Path\ChDir.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetLoader.cs">
-      <Link>Editor\Loaders\Tileset\TilesetLoader.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs">
-      <Link>Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Math\ColliderFactory.cs">
       <Link>Editor\Math\ColliderFactory.cs</Link>
@@ -365,12 +392,6 @@
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\DataCompression.cs">
       <Link>Editor\DataCompression.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverError.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverError.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.ObjectLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.ObjectLayer.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolylineReduction.cs">
       <Link>Editor\Collision\Geometry\PolylineReduction.cs</Link>
@@ -390,35 +411,14 @@
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Math\ColliderFactoryOrthogonal.cs">
       <Link>Editor\Math\ColliderFactoryOrthogonal.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolygonEdgeGroup.cs">
-      <Link>Editor\Collision\Geometry\PolygonEdgeGroup.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Loaders\SuperObjectLayerLoader.cs">
       <Link>Editor\Loaders\SuperObjectLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\StringConstants.cs">
-      <Link>Editor\StringConstants.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Extensions\RectUtil.cs">
-      <Link>Editor\Extensions\RectUtil.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Helpers\ReadOnlyPropertyDrawer.cs">
       <Link>Editor\Helpers\ReadOnlyPropertyDrawer.cs</Link>
     </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetTemplate.cs">
-      <Link>Editor\AssetTypes\SuperAssetTemplate.cs</Link>
-    </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\CustomEditors\SuperWorldEditor.cs">
       <Link>Editor\CustomEditors\SuperWorldEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Errors\ImportErrorsEditor.cs">
-      <Link>Editor\Errors\ImportErrorsEditor.cs</Link>
-    </Compile>
-    <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.ImageLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.ImageLayer.cs</Link>
     </Compile>
     <Compile Include="C:\Users\Abc81\Downloads\com.seanba.super-tiled2unity\Editor\Importers\TsxAssetImporter.cs">
       <Link>Editor\Importers\TsxAssetImporter.cs</Link>

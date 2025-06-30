@@ -7,14 +7,10 @@ public class RhythmController : MonoBehaviour
     // 单例模式，获取静态成员属性，即节奏控制器对象
     public static RhythmController Instance { get; private set; }
 
-    public float bpm = 120.0f; // 音乐的 BPM
-    //public float noteSpeed = 500.0f; // 音符滚动速度
+    public float bpm = 105.0f; // 音乐的 BPM
 
     // 进入曲谱前的空出的节拍数
     public int enterBeat = 8;
-
-    // 音乐源
-    private AudioSource audioSource;
 
     /* 简易乐谱部分 */
     // 定义一个公共的枚举
@@ -34,7 +30,7 @@ public class RhythmController : MonoBehaviour
     // 当前歌曲位置（以秒为单位）
     float songPosition = 0.0f;
     // 歌曲上一帧的位置
-    private float lastFrameSongTime = 0.0f;
+    //private float lastFrameSongTime = 0.0f;
 
     // 当前歌曲位置（以节拍为单位，从0开始）
     int songPositionInBeats = 0;
@@ -67,21 +63,11 @@ public class RhythmController : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        // 注册BeatStepForward函数
+        GameManager.OnMusicAction += BeatStepForward;
         // 计算每拍的时间间隔（以秒为单位）
         beatInterval = 60.0f / bpm;
 
-        // 获取声音源
-        audioSource = GetComponent<AudioSource>();
-
-        // 播放音乐
-        if(audioSource != null )
-        {
-            audioSource.Play();
-        }
-        else
-        {
-            Debug.LogError("Cannot find AudioSource");
-        }
     }
 
 
@@ -121,17 +107,16 @@ public class RhythmController : MonoBehaviour
         // 更新上一帧的歌曲位置
         lastFrameSongTime = songPosition;
     }*/
+
     void Update()
     {
         // 记录音乐开始播放的时间
-        if (dspSongTime == 0.0f)
+        /*if (dspSongTime == 0.0f)
         {
-            dspSongTime = (float)AudioSettings.dspTime;
             songPosition = 0f;
-            lastFrameSongTime = 0f;
-            lastSyncTime = 0f;
-            Debug.Log("dspSongTime:" + dspSongTime);
-        }
+            //lastFrameSongTime = 0f;
+            //lastSyncTime = 0f;
+        }*/
 
         // 每帧临时更新songPosition
         songPosition += Time.deltaTime;
@@ -145,19 +130,25 @@ public class RhythmController : MonoBehaviour
         }*/
 
         // 一拍后的处理
-        if (timeSinceLastBeat >= beatInterval)
+        /*if (timeSinceLastBeat >= beatInterval)
         {
             timeSinceLastBeat -= beatInterval; // 保留余量而非置0
-        }
+        }*/
 
         // 更新节拍位置
-        songPositionInBeats = (int)(songPosition / beatInterval);
+        //songPositionInBeats = (int)(songPosition / beatInterval);
 
         // 调试信息
         Debug.Log($"timeSinceLastBeat:{timeSinceLastBeat}; songPosition:{songPosition}; songPositionInBeats:{songPositionInBeats}");
-        Debug.Log($"AudioSongPosition:{(float)AudioSettings.dspTime - dspSongTime}");
         // 更新上一帧的歌曲位置
-        lastFrameSongTime = songPosition;
+        //lastFrameSongTime = songPosition;
+    }
+
+
+    public void BeatStepForward()
+    {
+        songPositionInBeats++;
+        timeSinceLastBeat = 0;
     }
 
 
