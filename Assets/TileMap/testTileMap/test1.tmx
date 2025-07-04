@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="staggered" renderorder="right-down" width="64" height="64" tilewidth="32" tileheight="16" infinite="0" staggeraxis="y" staggerindex="odd" nextlayerid="34" nextobjectid="1">
+ <tileset firstgid="1" source="tiaozhenglayrsno.tsx"/>
+ <layer id="5" name="图块层 1" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzFmslu4zAQRGlAnmNuc/P/f+eMgRBoVKp6Y8sJQMiLxO5XvZCS81hrPZrj/feXjP39F4x9TWV+9vl7rtf3WMKOGs//4zKjy74HsqMv6FOFP2J/ETvIhJzXtwZP+LzrF4t/JR6d4fFH11r25wH3tqfYp5kZ+8vYimxi3PdrvNbqoXLZDhX/ae6dx8j/Cq6xMbf8WwNVn6vJv+ea6DGXOWLMI37LbnlRBxbnbOyZBrYPIf9adf59Pat5TwOrHea8HREz5gLrAdkeVOHHvGH9jvUBVfeZ+CNT5KOXExO1jrZYv480ULmP8cc+eso/sbeI2LP82fh7zComkQYTOng5hhqoXsA0eL9fCf4LjpFPF7y+g30V+B+L577q/6gD7h+v5DUTGmT6S1YD1MFb/6I6wHO/4Bz8fgXzeuxY+2wubz309kGd/m1r2+rB4m/X0Dtiz7RivVCtAZn8Z3aq/Hey4/kqByr8Km6q1i8z34QGFX6sY7tfjjSo2FKf4/3UKX/kD8bklD+rgcev4u9dN5X7uC5v3TMaZG1G+TfF3+nH7JlPlT+yHfFv3b24ZDTAPpa9Dvux0gD3ghn+TP5N8Hdse/xsP+Dxd33wnnVUNOiyKw3YntDWKvO3W3+n/Crvq7G3+7oOf0cDy+7VgKdBt+7RB/u8K9Kgwh/Z/VqcN8N/yj7Nr3ToxD+jwV38jxVrkGVn/qCdDv9J3WMskf+5fvJ/rRx/RYMHfJetARwndW+ZsQY8DX6Dn83diX3Ev4/s2XmGX/mJ+4mIP5MDXX7UgP3GhRpcBRseP67tHn8mt07YH+tn7WMd2GPGR4//tTR/tbZY7LP+IT+LPd4TZNc/5mfE762Dak7mXycHIn5k7+RAlr8ae/THmwcZvN4XjRP+VeC/xFz2fdYvdY6q/VN+67d6zs76H1sHcZ4OfyYvIg28+x/Fj+xV/gx7h1uxK378/aOjgc1fxY+vp3r+FD97/tHhXw6/Yj/Z7yhuzG3kV7//VQfWADKovL+LP9LBWx+q9lgf2DmAPq31kx+5T9gVN6sBrIdO/kc5gD4twornT/AzHTL83fxXOWD7mF3rWOxPmCvs6v8eTvgjDRT/VM5HNcB+55zmxxrwWO9kjzTw8uGU32qgetsn+DM9UOXBFH82D2z9/Bb/ZPy9PuDxr1/gZ3VxarfCz3yeYmc6ZHrghN2sBt4cHfv4ulr/ih/nUbYr/MzOOtTfi3+G3Ys/qyfPH9Tg02se41fH6v1fRgOP/w52j99jxvcdW0wL3N9P73UjvxT/ZP/z8kDxf4JdrX3R3u99XE27mRp4Jeb6M8Sv9PDifzX5lQbs+eDOga6dau5n+O13+2+Cn8X/zjo44d/Hblyy8c/WwYn9qA+wuFv+/Xeqgb0HvFsDj5nxq8+77Gx8mj8bf0+Xx6AGihs1mNajmge4//kk/3ROVNjZ+Af9wl5t
+  </data>
+ </layer>
+ <layer id="6" name="图块层 2" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmt1u3SAMgJE2dS+w7mrVfDElveik3bQ3e//3WtHCjuXa2ICBhPaTUH5OTuAzJCSEEOr5+Zruj5RI298azisBR8rxiUlefCXb1L+newSU3zl3T/8EjgOOAfXfnPMFwzEj/DHUH9e9pz8YjxvpnsAxoG3fKwZQcOws/1nXPYW670dqhd7/MDEGZ/GP0Lr38J8BzC7AZCDz259RhRjAo7AfHPO44jUADf+l7eNq/uB0np0se1PT5393L8WNs/tH95ceBTkY7R8pjUGrv5bfHvyeg+h5S8tCgcYybEqePetfimlJDKCxDMnf8jwwov4jVn8ozO+hIa9e9c/R05/GgOaVu8697wH4XJuwzpH6OyjIi3NPeW3B5ta7/W9kKZH6PCjIC/tzcbDWrWcbwOfC92HNv9Q9vdM/BLkdWPu4nm2g5BqAwnyi/+9w8+fGd3r6c/2L1P41IJT7/wi3NoDdtf6fgmPkMUYm1X8OqMgHXwPUvxQv/5r6h4p8vhxLr3FN7D8yBr+OJTTk5+W/h/7+cCyfmX0e1I6vj/KPgLLdgsU/d7/3do/Q+zEI6xIl45qz/aXzt/hjtPbZ6t8L6p9SKSv4RyC0+UsxsDz79Bj3GYHlW67FPS17jQP1/A5j9dfGv7h0dj6Hf95Pr+kuc5xl7E/aPjspBhS6z3uuyZmh14OXuyXOZ4DeEzz8uXvMyDkk0vdfSq/5Pdw5R86jKfWn6y1wMR05j6rGndtuYWYMav0Ds13LrPbPuXPfQnuXQ3Id4f9M9r2EtzHQyuHxXDO6/3sMb/2Tt3ad0/l9VycXA61druYfWdFde0/EMVjRXyP5v0d3zIe/rS+++rt9jvfgn+vjLc/6u7B+FbTnbe1dbwX/O7Re+v41Y16nN3hcU4sB5er1T8m9g1JWc09IMeBYNQYWat1XiVOL/yoxiORcpO9eH/513OuH/D/OemwLlnnOnDNe/wtqpTDj
+  </data>
+ </layer>
+ <layer id="7" name="图块层 3" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzlmVtqwzAQRW9oF5BC8+WPQD+c7qH731cYWsEwlS0/5iFlDoiQEGwdXXkk28B5PkWL5K3SrOnFnfB2L/TiT0T5n2FS6cUv3u4aTNAfg1GYoO8/EhOOjcGPTXdcKc7fyJn/0ey30Pv8sHQfgcz+md2JzP6Z3Qkr/97rPZE1+4l9aviPdI8jnc+63zGOO6Gd/Uj+S9kf9S/uGf3J+co+r0p93MqR9UUze/5cS8vdYx5p1j7t7Efy/4Ju9oBfLdHc84zs3xuea0mv/r3B1xnr/vXoLxlpv2NBdn8io3/Uu9y9WD53GcHfgrJWkvc9siMByL1iLftXng+tvbLV9dDDOC/dK/Gx0KwJszgmx7PulPe/recl3P1d4bzSn/t61t4t/pPoj8YYkP8H/rt6rr1H3AnN/CPHYO/c16TmX4h0B9rumvkvnYP/dlE4n2TNH1j316z/S8fj7tr+LXegft2j8v0Mc/svJv5EtP8DdX/ue4Gfv8Q6+8dfW+JSaUdZuk+M9l+b/1rua0S5E1v9ATt/ond/jzGQWLsTPftLvP1r7pr+LR+5F7WA/Ne8LOvfnr11hL/m2lcj2p3g6z/381j3eoBf/7W8X9mdmFkjsvkTNXcghztBnjPy5V6oeWfyJ7JlLuE1MCOZ3YlW/rcdx7rt/H8kT+JmH8w=
+  </data>
+ </layer>
+ <layer id="9" name="图块层 5" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmcFuwyAMhonSB1gOPe/QS7VpT7D3f68VaUgWghIS+7eJ+SSkikRJPpsYSEO4Hut/88gafPtHpv+YPF/tq+P835PHLfHUfgAjfGs/gCKe3SOe/T27Rzz7e3aPcPmPNN8nZu77GXV9m3PU/Sr7G8/+Z92nPz4GR+eX3PVozZdwR8SQyz8yoj/9pnF2vuce96j3KMXgh+Fao/pzrPUeDNegIOuoxbWuxXkUuY9557/BnmJiEQv513o/N9K0SLX589U+FO6f3Fv3lqxXWmt9mn+N2CdS/vM+BNrjP6EVfyv+KPJxZdU/1YObwDUp6d1HjL+9//9Sdwn/NevbAqbe9PpHuPxL31WSO8L/iDs3pRjQ8S8ZA2v+tE/6/e91l8xDrQZazb1EDdzTx4Uld8uU/Lnn/xYL8F6Umjt6P7SE8zHo3SfWah63f8uLw70XpHvLz7P/ld0j1K/k2TouhQV/afd3Lqiav1RaKPzmpuWUr8Ul5vvctRYHCVr5pHtRxHyP9t8D8vtvaexr1H8Keq1XGwOaSPtby7kG092f92Qy8c1d6NxRuAffMfgDj9EMLg==
+  </data>
+ </layer>
+ <layer id="8" name="图块层 4" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmU2OwyAMRpGYA0xPMJpZNN20u656/3vNICWS5UKSSezPIPtJKOmPYp4xkLQpBcGYvE5+HgS9cLPuQBAEwcDEfh8EQeCDT3C8nvYXKfcsdB003vy//9rPfC5Z9zmNk4OFEf2fgBhHQI//HRhrDz3WPnKf6dGfg97ne2LE9VmSnPzmIKcx/DXXqxH8NSneX9adMMbr2LdA5sMy9/SZh6KxHtSuh1x39v7/t/TpQzg+d0XvPUf8pXLAXWtNk/+6F7TGn8ZA5aDl/2CvNftSu66lOwfRl7UcaHGk9rVo+Wtxxl16/q/FsgbZp9780c8/mnGOPCeuuaN+F7qC4nB6qcUraWisx35KNu6X+VjzR/4eWrynuaFp5UDDn/vRmtfy35rbmR01mdK7J/eXzsGe9W1tHkhS86PvaflvQf21530rB7UjkiVPCH96TuvfklIDiDW/NvY9+Bcu2185DV/7rPY9K3j9e/Tnzere3wrq7dG/4HXsgyAIPOPpfqfwC3swEMI=
+  </data>
+ </layer>
+ <layer id="10" name="图块层 6" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmTsOwjAMQCO1B2BhYkAwsfDZuf+9wFIjVW0aQupfYj/JAwOtn9M0ThpCu7ylE0DiNIVFTouwxNLd/W0x974J5yKBj71Nd8Cyv2V3wLK/ZXdY4/b6D1O0Bkav06o7gOk/zH5zUrvfxOpzh7CuwV44auj+OO98bPf5NanBWvOs+j++8Qz4uXKuKRp7Hs41pNSd81yTew29V/yn1Z4Hgzg/4/ynuL5mIL9D0J8nBfP1/iCcSw7K95VUr68F8D5LJyHE5RvXYHfst+Csh8baU/SsI9N9tij9/kOV0xjWNaDYb26R8o89zyuREyZjWPtTnDVsIT32QO75p67Bv/5Uzz/n/SIa3CO5dwAVNf7cc4AKTe6RVA2kWfpr7Emo6Mm9Zp+Y8m+9DqXk3LX77z0T+OWu3X8vlt0jvfv/8ujZHc52Snx69QdKXHp1/4fe/FPnGjl6cq/Fur/jOI7jOI7jYHCcwrHJBxHWEB8=
+  </data>
+ </layer>
+ <layer id="11" name="图块层 7" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmEkOgzAMRSNxgd6galcVVYdNV73/vYpVIUV0EBjjePhPimBBSJ4TsKGUWHRfmhf6lf09Ok9ZEwPP7qehnVf09+wugXf/7Guf2T+zO5HZn+PeVUfP7gTXP0Ktk9md8Ob/FLyXFfdWeyiT/9SVm++22PctniNL+V7Dn75pH0L3kp6r1vr3P85bo7X3R+c5e/9fnrkLzKVG89mnGFwY/bzXOSNrcp5lJOuiKVFqXQ6Ran0Oh/L23pWc/gR571tPojFZ194CLWN/HdqtfNY8WnPSfO+eZl6nuR6auceav2buteZej6cRAw/+W2HVvR43u/9WWHe3Qmb/SO6c/wSR/Jfi2V3qn5DnGEiQ3Z+IGoO5XpH9s8bgWJY5RfPnkD0G2f0BAAAAAAAAAADA4wWGAQk0
+  </data>
+ </layer>
+ <layer id="12" name="图块层 8" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmE0KwjAQhQeSA9gTuHDjxqUr738vGVAspWJ/0udM3vugtIs2yfcmpCFm/VBfV0auO7/P7N4CZn9md4fZn9ndYfSvozubu1MnF4oHsK9vqPbzzwwc4V4atYMgs/+9QRt1cm9BsXxzIKN/i/o7rdc8dz81bjMTEec+cp/xrj0qh9uGb44eW+Q1EDW2qBkUw4wton8xnP+4v0jI3+wM7i9aBsj9SUR/NOMMGLNAr7trQa6FrBlE90cwGHcGg30yYIW19m+iuEcZx79gnocZ92JzZ1h7zrWm/+NMWeyF2d1h9p9zZ/J3evVf4tGru7PUp9cMlnr06L6WjHugX1xWvs9cfyGEEEIIIYQQQgixjSdmAQQz
+  </data>
+ </layer>
+ <layer id="13" name="图块层 9" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJztmcsKwjAQRQfyGS4EBXcuXbnUqv//RWYWhVK0pWlmcsPcA0NLH5mcaRNSKtKWwySiEdldiewf2V2J7B/ZXenV/16hjV7daxHZH9E9OeaK6n8QTHcliX0N6C9yEzx3xcNfQX7+HiC6K2m2tUT9rwX3WffNawyU4NU31Bok8ekbon8SP/9pPiToL3J0zodYA89caP7epD/7LTjlODvn9J53EYleg+j+SvQaRHYfoT8OSH1pQS/+jxzPHEOOV453js/ONq3cL0btjv/Khh/HSujNf2RYv2QVy/fe2r8Gkf2t5zxk/6W1R626tPRfcvBwV1r7r9Vgy/ESWvtvPV97PY48/pW5a+35sCf/XtdAe/H8R4lI9G9wJXoNIrsTQgghhBBCCCFkH19YcguT
+  </data>
+ </layer>
+ <layer id="14" name="图块层 10" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2E0KwjAQBeCB9AD1BKJLRV1J738zO4tAiLXC2Pmx8z4oFlGTl2kSIhEAAABkU7w74Mwi/9WgDalC+mOQPT97GrQhYZH/ovz7v9DOPlHu/Gxq7m+C7//7HlWfAck6aLU+aZPOg0L7GIPp+0feFNpPfqmaffTuiBPOfvTuhJPTfJ0pb+0jyLrusMzrLvPee+7z9Vh4fzBoO+reO5BP/ihjMHSvGtrMI8XL3t9vra33geLsv31mjTHon/WItdcUaa63LNe8aFB7fRH3Ooba68ucnWXO75l9rd0MtV9r2zK/F2n9tzwDRpz31aeMVmdgb0sZs2Svls58WfNny161//lkzZ81e4X8AAAAAAAAAAAyLwlDBTY=
+  </data>
+ </layer>
+ <layer id="15" name="图块层 11" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt1TsKwzAQBuEFXSA5Qkgdp8r9rxZvETAuTdAvmPnApZFm5UeVJIlopDcQZj97Bt1+m7DOZ8IaV9DPf8bZr2z22b8u3EN+Punv5yjuDEax+x/F7m/34rb/0PuTkrPf9uu9X8/Q+uTvTqN+e8//XftZMyC3t2Mzrf/cS2pvtPM+Irc3cj+5vZH7ye2N3J9sX2Hm6f70DJLrp9vbCnuQJEmSJEmSJEnS/3wBKjYCGQ==
+  </data>
+ </layer>
+ <layer id="16" name="图块层 12" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2DEKgDAQRNGB5BaewdL7X022CEjARuJmYf4D0UbMj5oiUq5jOpzM7fT7qNrekp7j3F+1PTT9Pwf0S5fqtYeM/lDx3Yfs9a+arP4Q/eeH+zLHWE3W/1lVk+8cNHn3B/p92wf3/p367gFs1EX/8+ykv1w7cZ8D5+9/YA0EAABYx31fw31vy7kdAAAAAAAAAAAAwHo3uvcFfg==
+  </data>
+ </layer>
+ <layer id="18" name="图块层 13" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt09EKgyAYhuEfzJtZdOz939mQTQhrjDk17XsfED0o6tUygzLX6Tlrp+f8qkf/qO2Rs/Z7oN4fjboHPfof2TyS1u3BXt0jn39rYbfeCu73tV7kIukbKOFt/v6odA98Ns8qfL/kwH9YK7nL+Ze6y///D/V+AAAAYHbLeyhasqEk71bbg7N+NcrnH6VmZ3rtCf267Yl6PwAAAAAAAAAAAADU9ATiogO2
+  </data>
+ </layer>
+ <layer id="19" name="图块层 14" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2csJgDAQBcBAGkklWoD2X09iBxHhqWQG9vz2c9xS1laDWduoPZg3o5bsDr7G/OZPOUadwbwZ6du3cB7A37W3GwAAAADgtpX/Lhe/JwAAAAAAAACA5zoTfQF8
+  </data>
+ </layer>
+ <layer id="20" name="图块层 15" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2bENADAQAjEk9t85Q3w67A2uhSZpdjX61/uXrfcDAAAAAMBv69u77wkAAAAAAAAAAG4ew2kAJQ==
+  </data>
+ </layer>
+ <layer id="21" name="图块层 16" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2bENADAMwzAB+f/n/hB0C/mBVrtqumvSDwAAAAAA/HN9e/e9AAAAAAAAAAAA7D32SAAZ
+  </data>
+ </layer>
+ <layer id="22" name="图块层 17" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0MEJAAAIAzGh++/sEAo+TCa4NgUAAAAAAGzKdcCx1O8PPm8HAAAAAAAAAABgpgHaQgAQ
+  </data>
+ </layer>
+ <layer id="23" name="图块层 18" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0MEJAAAIA7GC++/sDiL4MJng2gQAAAAAgG11HXCs8vuDz9sBAAAAAAAAAACAuQYyQgAN
+  </data>
+ </layer>
+ <layer id="24" name="图块层 19" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0MEJAAAIA7GC++/sDoL4MJng2gQAAAAA2FDXAccqvz/4vB0AAAAAAAAAAACAmQZKQgAN
+  </data>
+ </layer>
+ <layer id="25" name="图块层 20" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0EENAAAIA7El+PeMBh6EB62C2xIAAAAAttR1wLHK7w8+bwcAAAAAAAAAAAAA5hpiQgAN
+  </data>
+ </layer>
+ <layer id="26" name="图块层 21" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt2cEJADEMBDFD+u/5cBEhcCNV4J2vZwAAAICbzusDHjvTblDeDgAAAAAAcEv9B2N/mx9se/+qN6jvX/UG9f2r3qC+f9Ub1PeveoP6/lVvUN+/6g3OaGD/vxt8NBEAiA==
+  </data>
+ </layer>
+ <layer id="27" name="图块层 22" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0EENAAAIA7El+PeMBT6EB62C2xIAAAC21XXAscrvDz5vBwAAAAAAAAAAAAAA5hqSQgAN
+  </data>
+ </layer>
+ <layer id="28" name="图块层 23" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0LENACAMA8EU7D8zSkcRChoa30ke4F0FAP+sY2nWsCRTf8oHt/aU/nb2Jvcntjf92f1Nf247AAAAAAAAAAAAAADwZgMo2ADB
+  </data>
+ </layer>
+ <layer id="29" name="图块层 24" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0DERAAAIA7He4d8zEthgIFHwbQIAwJa6DjhW+f3B5+0AAAAAAAAAAAAAAADArAHCQgAN
+  </data>
+ </layer>
+ <layer id="30" name="图块层 25" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0DERAAAIA7He4d8zDhhhIFHwbQIAbKrrgGOV3x983g4AAAAAAAAAAAAAAADArAHaQgAN
+  </data>
+ </layer>
+ <layer id="31" name="图块层 26" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0DERAAAIA7He4d8zClhhIFHwbQLAtroOOFb5/cHn7QAAAAAAAAAAAAAAAADArAHyQgAN
+  </data>
+ </layer>
+ <layer id="32" name="图块层 27" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0DERAAAMAjHu6t9zDXRnaKLgIQEaph1QNvn9weftAAAAAAAAAAAAAAAAAADcFgpRAA0=
+  </data>
+ </layer>
+ <layer id="33" name="图块层 28" width="64" height="64">
+  <data encoding="base64" compression="zlib">
+   eJzt0MENADAMAjGk7L9zlXcHyAN7AXQkt+Z4/1Jz+5p0f9DcDgAAAAAAAAAAAAAAAAAA/B7g0QAQ
+  </data>
+ </layer>
+</map>
