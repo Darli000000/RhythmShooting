@@ -102,7 +102,7 @@ public class RhythmController : MonoBehaviour
         //songPositionInBeats = (int)(songPosition / beatInterval);
 
         // 调试信息
-        Debug.Log($"timeSinceLastBeat:{timeSinceLastBeat}; songPosition:{songPosition}; songPositionInBeats:{songPositionInBeats}");
+        //Debug.Log($"timeSinceLastBeat:{timeSinceLastBeat}; songPosition:{songPosition}; songPositionInBeats:{songPositionInBeats}");
         // 更新上一帧的歌曲位置
         //lastFrameSongTime = songPosition;
     }
@@ -110,6 +110,9 @@ public class RhythmController : MonoBehaviour
     // 回调函数，在wwise触发节拍上的回调事件时调用
     public void BeatStepForward()
     {
+        // 调试信息
+        Debug.Log($"timeSinceLastBeat:{timeSinceLastBeat}; songPosition:{songPosition}; songPositionInBeats:{songPositionInBeats}");
+
         songPositionInBeats++;
         timeSinceLastBeat = 0;
     }

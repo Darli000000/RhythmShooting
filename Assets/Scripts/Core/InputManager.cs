@@ -58,6 +58,17 @@ public class InputManager : MonoBehaviour
     }
 
 
+    public Vector2 GetLookDirection(Transform playerTransform)
+    {
+        Vector3 screenPos = Input.mousePosition;
+        screenPos.z = Camera.main.nearClipPlane;
+        Vector3 worldPos = Camera.main.ScreenToWorldPoint(screenPos);
+
+        Vector2 dir = (worldPos - playerTransform.position);
+        return dir.normalized;
+    }
+
+
 
     // Start is called before the first frame update
     void Start()

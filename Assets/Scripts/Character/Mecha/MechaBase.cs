@@ -27,7 +27,7 @@ public class MechaBase : Character
         
     }
 
-    public  override void Move(Vector2 dir)
+    public override void Move(Vector2 dir)
     {
         movement.Move(dir, moveSpeed);
         

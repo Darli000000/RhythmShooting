@@ -7,16 +7,26 @@ public class PlayerController : MonoBehaviour
 
     // private Movement movement;
     private Mecha mecha; // 存有移动速度等属性
+    private Animator animator;  // 存储动画播放器
 
     void Start()
     {
         mecha = GetComponent<Mecha>(); // 获取机甲组件
+        animator = GetComponent<Animator>();  // 获取动画播放器
     }
 
     void Update()
     {
         Vector2 moveDir = InputManager.Instance.GetIsoMovementDirection();
         mecha.Move(moveDir);
+
+        Vector2 lookDir = InputManager.Instance.GetLookDirection(transform);
+
+        // todo:后面需要根据状态来判断是否使用移动动画
+        animator.SetFloat("MoveX", lookDir.x);
+        animator.SetFloat("MoveY", lookDir.y);
+        // todo：设置朝向与移动方向的正负值
+        animator.SetFloat("LookDir", Vector2.Dot(moveDir, lookDir));
 
         // 控制闪避
         if (InputManager.Instance.IsDodgePressed())
