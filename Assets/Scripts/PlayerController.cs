@@ -8,7 +8,7 @@ public class PlayerController : MonoBehaviour
     private MovementController movementController;
     private ShootingController shootingController;
     private Vector2 lookDirection = Vector2.right;
-    private Rigidbody2D rb;
+
     public float moveSpeed = 5f;
     public Transform firePoint;
     public Weapon weapon;
@@ -22,7 +22,7 @@ public class PlayerController : MonoBehaviour
         shootingController = new ShootingController();
         // animator = GetComponent<Animator>();
         mainCamera = Camera.main;// 使用主摄像机
-        rb = GetComponent<Rigidbody2D>();
+
     }
 
     // Update is called once per frame
@@ -37,7 +37,7 @@ public class PlayerController : MonoBehaviour
     private void HandleInput() 
     {
         // 移动输入
-        movementController.Move(rb,moveSpeed);
+        movementController.Move(this.transform,moveSpeed);
 
         // TODO：移动动画
 

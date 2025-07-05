@@ -71,43 +71,6 @@ public class RhythmController : MonoBehaviour
     }
 
 
-    // Update is called once per frame
-    /*void Update()
-    {
-        // 记录音乐开始播放的时间
-        if (dspSongTime == 0.0f)
-        {
-            dspSongTime = (float)AudioSettings.dspTime;
-            lastFrameSongTime = 0f;
-            Debug.Log("dspSongTime:"+dspSongTime);
-        }
-
-        // 确定自歌曲开始以来经过了多少秒
-        songPosition = (float)(AudioSettings.dspTime - dspSongTime);
-
-        // 距离上一帧经过的时间差
-        float deltaTime = songPosition - lastFrameSongTime;
-
-        // 更新距离上一拍的时间
-        timeSinceLastBeat += deltaTime;
-
-        // 记录一拍内的时间
-        if (timeSinceLastBeat >= beatInterval)
-        {
-            //Debug.Log("timeSinceLastBeat:" + timeSinceLastBeat + "; songPosition:" + songPosition + "; songPositionInBeats:" + songPositionInBeats + "; musicSystemTime:" + AudioSettings.dspTime);
-            timeSinceLastBeat -= beatInterval;
-            //Debug.Log("deltaInterval:" + (AudioSettings.dspTime - songPosition - dspSongTime));
-        }
-
-        // 确定自歌曲开始以来经过了多少个节拍
-        songPositionInBeats = (int)(songPosition / beatInterval);
-
-        Debug.Log("timeSinceLastBeat:" + timeSinceLastBeat + "; songPosition:" + songPosition + "; songPositionInBeats:" + songPositionInBeats + "; lastFrameSongTime:" + lastFrameSongTime);
-        
-        // 更新上一帧的歌曲位置
-        lastFrameSongTime = songPosition;
-    }*/
-
     void Update()
     {
         // 记录音乐开始播放的时间
@@ -144,7 +107,7 @@ public class RhythmController : MonoBehaviour
         //lastFrameSongTime = songPosition;
     }
 
-
+    // 回调函数，在wwise触发节拍上的回调事件时调用
     public void BeatStepForward()
     {
         songPositionInBeats++;

@@ -17,7 +17,7 @@ public class MovementController
 
 
 
-    public void Move(Rigidbody2D rb,float moveSpeed)
+    public void Move(Transform transform,float moveSpeed)
     {
         Vector2 moveDir = Vector2.zero;
 
@@ -57,7 +57,7 @@ public class MovementController
         if (moveDir.sqrMagnitude > 1f)
             moveDir.Normalize();
 
-        rb.velocity = moveDir * moveSpeed;
+        transform.position += (Vector3)(moveDir * moveSpeed * Time.deltaTime);
     }
 
     // Update is called once per frame
