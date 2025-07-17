@@ -5,8 +5,9 @@ using UnityEngine;
 
 public class Movement : MonoBehaviour
 {
-    // 脚步校准倒计时
+    // 脚步节拍校准倒计时
     private int calibrationCountDown = 0;
+
     private Animator animator = null;
 
 
@@ -15,7 +16,7 @@ public class Movement : MonoBehaviour
     {
         // 注册FootstepCalibration函数
         // todo：后续可以等状态变为move 状态时再注册这个函数
-        GameManager.OnMusicAction += FootstepCalibration;
+        //GameManager.OnMusicAction += FootstepCalibration;
 
         animator = gameObject.GetComponent<Animator>();
     }
@@ -41,8 +42,11 @@ public class Movement : MonoBehaviour
     // 脚步校准
     public void FootstepCalibration()
     {
-        // 调试信息
-        if(calibrationCountDown <= 0)
+        // 获取动画状态机状态
+        AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+
+        // 行走状态下矫正脚步
+        if (stateInfo.IsName("TMechWalk") && calibrationCountDown <= 0)
         {
             calibrationCountDown = 2;
 
@@ -53,6 +57,7 @@ public class Movement : MonoBehaviour
         }
         calibrationCountDown--;
     }
+
 
 
     // Update is called once per frame

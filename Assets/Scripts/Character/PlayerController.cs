@@ -9,24 +9,53 @@ public class PlayerController : MonoBehaviour
     private Mecha mecha; // 存有移动速度等属性
     private Animator animator;  // 存储动画播放器
 
+    // 移动相关
+    private Vector2 moveDir;
+    private bool isMoving = false;
+
+    // 视角相关
+    private Vector2 lookDir = new Vector2(1,0);
+
     void Start()
     {
         mecha = GetComponent<Mecha>(); // 获取机甲组件
         animator = GetComponent<Animator>();  // 获取动画播放器
+
+        lookDir = mecha.GetDir();
+        moveDir = lookDir;
     }
 
     void Update()
     {
-        Vector2 moveDir = InputManager.Instance.GetIsoMovementDirection();
-        mecha.Move(moveDir);
+        // 获取移动方向
+        moveDir = InputManager.Instance.GetIsoMovementDirection();
+        
 
-        Vector2 lookDir = InputManager.Instance.GetLookDirection(transform);
+        // 准心的方向
+        // todo
 
-        // todo:后面需要根据状态来判断是否使用移动动画
-        animator.SetFloat("MoveX", lookDir.x);
-        animator.SetFloat("MoveY", lookDir.y);
-        // todo：设置朝向与移动方向的正负值
-        animator.SetFloat("LookDir", Vector2.Dot(moveDir, lookDir));
+
+        if (!Mathf.Approximately(moveDir.x, 0.0f) || !Mathf.Approximately(moveDir.y, 0.0f))
+        {
+            // 设置移动状态并移动
+            isMoving = true;
+            mecha.Move(moveDir);
+
+            // 设置人物朝向，控制动画
+            lookDir.Set(moveDir.x, moveDir.y);
+            mecha.SetDir(moveDir);
+
+            //Debug.Log("look direction move:" + lookDirection.ToString());
+
+            // 设置移动动画
+            animator.SetFloat("MoveX", moveDir.x);
+            animator.SetFloat("MoveY", moveDir.y);
+            animator.SetFloat("Speed", moveDir.magnitude);
+        }
+        else
+        {
+            animator.SetFloat("Speed", moveDir.magnitude);
+        }
 
         // 控制闪避
         if (InputManager.Instance.IsDodgePressed())

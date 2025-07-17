@@ -7,7 +7,8 @@ public class MechaBase : Character
     public MechaStats stats;
     public Weapon mainWeapon;
     public Weapon subWeapon;
-    public float dodgeDistance;
+    public float dodgeDistance;  // 射程
+    public float shootingRange;  // 允许射击的扇形区域范围
     protected Weapon currentWeapon;
     private Movement movement;
     // Start is called before the first frame update

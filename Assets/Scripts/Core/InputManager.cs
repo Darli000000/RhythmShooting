@@ -46,6 +46,7 @@ public class InputManager : MonoBehaviour
         else if (w && a && !d && !s) moveDir = isoUp;
         else if (s && a && !w && !d) moveDir = isoLeft;
         else if (s && d && !w && !a) moveDir = isoDown;
+        else if (!w && !a && !d && !s) moveDir = Vector2.zero;
         else
         {
             if (w) moveDir += Vector2.up;
@@ -55,6 +56,18 @@ public class InputManager : MonoBehaviour
         }
 
         return moveDir.normalized;
+    }
+
+    /// <summary>
+    /// 获取鼠标在世界坐标系中的位置（z=0平面，如2D游戏）
+    /// </summary>
+    public Vector2 GetMouseWorldPosition()
+    {
+        Vector3 screenPos = Input.mousePosition;
+        // 注意，屏幕坐标的 z 通常设为 Camera 到角色所在平面的距离
+        screenPos.z = Mathf.Abs(Camera.main.transform.position.z);
+        Vector3 world = Camera.main.ScreenToWorldPoint(screenPos);
+        return world;
     }
 
 

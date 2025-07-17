@@ -82,10 +82,10 @@ CMakeCache.txt
 # ============
 # Package Manager
 # ============
-/packages/
-/.package-lock.json
-/pnpm-lock.yaml
-/yarn.lock
+# /packages/
+# /.package-lock.json
+# /pnpm-lock.yaml
+# /yarn.lock
 
 # ============
 # npm
