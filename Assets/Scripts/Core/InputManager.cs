@@ -55,7 +55,7 @@ public class InputManager : MonoBehaviour
             if (d) moveDir += Vector2.right;
         }
 
-        return moveDir.normalized;
+        return moveDir;
     }
 
     /// <summary>
