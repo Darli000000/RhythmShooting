@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "com.seanba.super-tiled2unity": {
-      "version": "file:C:/Users/Abc81/Downloads/com.seanba.super-tiled2unity",
+      "version": "file:L:/Project/Game/Unity/RhythmShooting/SuperTiled2",
       "depth": 0,
       "source": "local",
       "dependencies": {
