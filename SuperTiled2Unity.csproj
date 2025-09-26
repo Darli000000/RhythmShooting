@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{7CEB0733-FB2C-60C7-BAA5-488C1E43F39F}</ProjectGuid>
+    <ProjectGuid>{9DBF29E8-0E94-003E-A257-B5F38A802D0E}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>SuperTiled2Unity</AssemblyName>
@@ -20,7 +20,7 @@
   </PropertyGroup>
   <PropertyGroup>
     <NoWarn>0169;USG0001</NoWarn>
-    <DefineConstants>UNITY_2022_3_62;UNITY_2022_3;UNITY_2022;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION;ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT;ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY;ENABLE_MONO;NET_STANDARD_2_0;NET_STANDARD;NET_STANDARD_2_1;NETSTANDARD;NETSTANDARD2_1;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;WWISE_ADDRESSABLES_POST_2023;UNITY_POST_PROCESSING_STACK_V2;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+    <DefineConstants>UNITY_2022_3_62;UNITY_2022_3;UNITY_2022;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION;ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT;ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY;ENABLE_MONO;NET_STANDARD_2_0;NET_STANDARD;NET_STANDARD_2_1;NETSTANDARD;NETSTANDARD2_1;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_INPUT_SYSTEM;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;WWISE_ADDRESSABLES_POST_2023;UNITY_POST_PROCESSING_STACK_V2;ODIN_INSPECTOR;ODIN_INSPECTOR_3;ODIN_INSPECTOR_3_1;ODIN_INSPECTOR_3_2;ODIN_INSPECTOR_3_3;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
@@ -60,119 +60,45 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.62f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\StaggerIndex.cs">
-      <Link>Runtime\StaggerIndex.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\MapRenderOrder.cs">
-      <Link>Runtime\MapRenderOrder.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperCustomProperties.cs">
-      <Link>Runtime\SuperCustomProperties.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperTilesAsObjectsTilemap.cs">
-      <Link>Runtime\SuperTilesAsObjectsTilemap.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\FlipFlags.cs">
-      <Link>Runtime\FlipFlags.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperObject.cs">
-      <Link>Runtime\SuperObject.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperGroupLayer.cs">
-      <Link>Runtime\SuperGroupLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Tiles\SuperTile.cs">
-      <Link>Runtime\Tiles\SuperTile.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Extensions\CustomPropertyExtensions.cs">
-      <Link>Runtime\Extensions\CustomPropertyExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Tiles\SuperBadTile.cs">
-      <Link>Runtime\Tiles\SuperBadTile.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperMap.cs">
-      <Link>Runtime\SuperMap.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\TileObjectAnimator.cs">
-      <Link>Runtime\TileObjectAnimator.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperImageLayer.cs">
-      <Link>Runtime\SuperImageLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\FillMode.cs">
-      <Link>Runtime\FillMode.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperWorld.cs">
-      <Link>Runtime\SuperWorld.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\StaggerAxis.cs">
-      <Link>Runtime\StaggerAxis.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\CollisionObject.cs">
-      <Link>Runtime\CollisionObject.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperTileLayer.cs">
-      <Link>Runtime\SuperTileLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperColliderComponent.cs">
-      <Link>Runtime\SuperColliderComponent.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperObjectLayer.cs">
-      <Link>Runtime\SuperObjectLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Extensions\GameObjectExtensions.cs">
-      <Link>Runtime\Extensions\GameObjectExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\GridOrientation.cs">
-      <Link>Runtime\GridOrientation.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\TileRenderSize.cs">
-      <Link>Runtime\TileRenderSize.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Extensions\SuperTileExtensions.cs">
-      <Link>Runtime\Extensions\SuperTileExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Errors\ImportErrors.cs">
-      <Link>Runtime\Errors\ImportErrors.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\ObjectAlignment.cs">
-      <Link>Runtime\ObjectAlignment.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\MapOrientation.cs">
-      <Link>Runtime\MapOrientation.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\CustomProperty.cs">
-      <Link>Runtime\CustomProperty.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Extensions\StringExtensions.cs">
-      <Link>Runtime\Extensions\StringExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Tiles\TilesetSprites.cs">
-      <Link>Runtime\Tiles\TilesetSprites.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperTileset.cs">
-      <Link>Runtime\SuperTileset.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\SuperLayer.cs">
-      <Link>Runtime\SuperLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Math\MatrixUtils.cs">
-      <Link>Runtime\Math\MatrixUtils.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\ReadOnlyAttribute.cs">
-      <Link>Runtime\ReadOnlyAttribute.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\Extensions\EnumerableExtensions.cs">
-      <Link>Runtime\Extensions\EnumerableExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\CollisionShapeType.cs">
-      <Link>Runtime\CollisionShapeType.cs</Link>
-    </Compile>
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\StaggerIndex.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\MapRenderOrder.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperCustomProperties.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperTilesAsObjectsTilemap.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\FlipFlags.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperObject.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperGroupLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Tiles\SuperTile.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Extensions\CustomPropertyExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Tiles\SuperBadTile.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperMap.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\TileObjectAnimator.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperImageLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\FillMode.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperWorld.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\StaggerAxis.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\CollisionObject.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperTileLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperColliderComponent.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperObjectLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Extensions\GameObjectExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\GridOrientation.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\TileRenderSize.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Extensions\SuperTileExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Errors\ImportErrors.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\ObjectAlignment.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\MapOrientation.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\CustomProperty.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Extensions\StringExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Tiles\TilesetSprites.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperTileset.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\SuperLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Math\MatrixUtils.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\ReadOnlyAttribute.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\Extensions\EnumerableExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Runtime\CollisionShapeType.cs" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Runtime\seanba.super-tiled2unity.asmdef">
-      <Link>Runtime\seanba.super-tiled2unity.asmdef</Link>
-    </None>
+    <None Include="Packages\com.seanba.super-tiled2unity\Runtime\seanba.super-tiled2unity.asmdef" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -507,12 +433,40 @@
       <HintPath>C:\Program Files\Unity\Hub\Editor\2022.3.62f1\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Sirenix.Reflection.Editor">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Reflection.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
       <HintPath>Library\PackageCache\com.unity.collections@1.2.4\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Serialization.Config">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.Config.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Editor">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.OdinInspector.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.OdinInspector.Attributes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Utilities.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.8\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Utilities.Editor">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Utilities.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">

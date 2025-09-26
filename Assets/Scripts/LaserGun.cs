@@ -6,7 +6,7 @@ public class LaserGun : Weapon
 {
     public GameObject laserRayObject;
     public LineRenderer lineRenderer;
-    public float maxDistance = 100f;
+    public float maxDistance = 40f;
     public LayerMask hitLayers;
     public GameObject hitEffectPrefab;
 
@@ -35,14 +35,20 @@ public class LaserGun : Weapon
         
     }
 
-    public override void Fire(Vector2 pos, Vector2 dir)
+    public override void Fire(Vector3 pos, Vector3 dir)
     {
-        /*GameObject bulletObj = Instantiate(bulletPrefab, pos, Quaternion.identity);
+
+    }
+
+
+    /*public override void Fire(Vector2 pos, Vector2 dir)
+    {
+        *//*GameObject bulletObj = Instantiate(bulletPrefab, pos, Quaternion.identity);
         Bullet bullet = bulletObj.GetComponent<Bullet>();
         if (bullet != null)
         {
             bullet.Init(dir);
-        }*/
+        }*//*
 
         Vector2 fireDir = (Camera.main.ScreenToWorldPoint(Input.mousePosition) - launchPosition).normalized;
         RaycastHit2D hit = Physics2D.Raycast(launchPosition, fireDir, maxDistance, hitLayers);
@@ -75,7 +81,7 @@ public class LaserGun : Weapon
     {
         lineRenderer.enabled = false;
     }
-
+*/
     /*void ShowLaser()
     {
         lineRenderer.enabled = true;

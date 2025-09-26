@@ -41,6 +41,9 @@ Diagnostic.data/
 # Unity3Domygameservice Open Game Panel binary
 OpenGamePanelBinary
 
+# ignore UserSettings
+UserSettings/
+
 # ============
 # Visual Studio
 # ============

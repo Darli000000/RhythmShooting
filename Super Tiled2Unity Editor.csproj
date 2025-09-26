@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{33FBA616-BE44-D081-719E-D7438DACC536}</ProjectGuid>
+    <ProjectGuid>{BBA76BC5-7167-2E81-B833-47D62C44A0B6}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Super Tiled2Unity Editor</AssemblyName>
@@ -20,7 +20,7 @@
   </PropertyGroup>
   <PropertyGroup>
     <NoWarn>0169;USG0001</NoWarn>
-    <DefineConstants>UNITY_2022_3_62;UNITY_2022_3;UNITY_2022;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION;ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT;ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY;ENABLE_MONO;NET_4_6;NET_UNITY_4_8;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;WWISE_ADDRESSABLES_POST_2023;UNITY_POST_PROCESSING_STACK_V2;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_EDITOR_ONLY_COMPILATION</DefineConstants>
+    <DefineConstants>UNITY_2022_3_62;UNITY_2022_3;UNITY_2022;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;ENABLE_NAVIGATION_PACKAGE_DEBUG_VISUALIZATION;ENABLE_NAVIGATION_HEIGHTMESH_RUNTIME_SUPPORT;ENABLE_NAVIGATION_UI_REQUIRES_PACKAGE;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;PLATFORM_INITIALIZES_MEMORY_MANAGER_EXPLICITLY;ENABLE_MONO;NET_4_6;NET_UNITY_4_8;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;UNITY_PRO_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_INPUT_SYSTEM;ENABLE_LEGACY_INPUT_MANAGER;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;WWISE_ADDRESSABLES_POST_2023;UNITY_POST_PROCESSING_STACK_V2;ODIN_INSPECTOR;ODIN_INSPECTOR_3;ODIN_INSPECTOR_3_1;ODIN_INSPECTOR_3_2;ODIN_INSPECTOR_3_3;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_EDITOR_ONLY_COMPILATION</DefineConstants>
     <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
@@ -60,374 +60,130 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.62f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\CustomImporters\CustomTmxImporter.cs">
-      <Link>Editor\CustomImporters\CustomTmxImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetTypes\SuperAssetMap.cs">
-      <Link>Editor\AssetTypes\SuperAssetMap.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\DrawOrder.cs">
-      <Link>Editor\DrawOrder.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\ImporterConstants.cs">
-      <Link>Editor\Importers\ImporterConstants.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\SuperLayerLoader.cs">
-      <Link>Editor\Loaders\SuperLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Settings\ST2USettings.cs">
-      <Link>Editor\Settings\ST2USettings.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\WorldAssetImporterEditor.cs">
-      <Link>Editor\Importers\WorldAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Config\SuperTiled2Unity_Config.cs">
-      <Link>Editor\Config\SuperTiled2Unity_Config.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Settings\LayerMaterialMatch.cs">
-      <Link>Editor\Settings\LayerMaterialMatch.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Exceptions\CustomImporterException.cs">
-      <Link>Editor\Exceptions\CustomImporterException.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Math\PolygonUtils.cs">
-      <Link>Editor\Math\PolygonUtils.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TiledAssetImporter.cs">
-      <Link>Editor\Importers\TiledAssetImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Tiles\BadTileTextures.cs">
-      <Link>Editor\Tiles\BadTileTextures.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\CustomPropertyLoader.cs">
-      <Link>Editor\Loaders\CustomPropertyLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\GUI\GuiScopedBackgroundColor.cs">
-      <Link>Editor\GUI\GuiScopedBackgroundColor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\MeshUtils.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\MeshUtils.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs">
-      <Link>Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\Tileset\TilesetAssetResolverError.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverError.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TmxAssetImporter.ObjectLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.ObjectLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\StringConstants.cs">
-      <Link>Editor\StringConstants.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\RectUtil.cs">
-      <Link>Editor\Extensions\RectUtil.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetTypes\SuperAssetTemplate.cs">
-      <Link>Editor\AssetTypes\SuperAssetTemplate.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Errors\ImportErrorsEditor.cs">
-      <Link>Editor\Errors\ImportErrorsEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\SortingMode.cs">
-      <Link>Editor\SortingMode.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Settings\TypePrefabReplacement.cs">
-      <Link>Editor\Settings\TypePrefabReplacement.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\SuperTileLayerLoader.cs">
-      <Link>Editor\Loaders\SuperTileLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\clipper.cs">
-      <Link>Editor\ThirdParty\clipper.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TilesetAtlasImporter.cs">
-      <Link>Editor\Importers\TilesetAtlasImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\AppDomainExtensions.cs">
-      <Link>Editor\Extensions\AppDomainExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\Sweep.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Sweep.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TmxAssetImporterEditor.cs">
-      <Link>Editor\Importers\TmxAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\GUI\GuiScopedIndent.cs">
-      <Link>Editor\GUI\GuiScopedIndent.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TiledAssetImporterEditor.cs">
-      <Link>Editor\Importers\TiledAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\StringExtensions.cs">
-      <Link>Editor\Extensions\StringExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Attributes\AutoCustomTmxImporterAttribute.cs">
-      <Link>Editor\Attributes\AutoCustomTmxImporterAttribute.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\TilePolygon.cs">
-      <Link>Editor\Collision\TilePolygon.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\GlobalTileDatabase.cs">
-      <Link>Editor\GlobalTileDatabase.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Settings\CustomPropertiesWindow.cs">
-      <Link>Editor\Settings\CustomPropertiesWindow.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\RendererSorter.cs">
-      <Link>Editor\Importers\RendererSorter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetTypes\SuperAsset.cs">
-      <Link>Editor\AssetTypes\SuperAsset.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\CustomPropertyExtensions.cs">
-      <Link>Editor\Extensions\CustomPropertyExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Icons\SuperIcons.cs">
-      <Link>Editor\Icons\SuperIcons.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\CompositeCollider2DExtensions.cs">
-      <Link>Editor\Extensions\CompositeCollider2DExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\SuperImportContext.cs">
-      <Link>Editor\Importers\SuperImportContext.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\Triangulator.cs">
-      <Link>Editor\Collision\Geometry\Triangulator.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Math\ColliderFactory.cs">
-      <Link>Editor\Math\ColliderFactory.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\Collider2DExtensions.cs">
-      <Link>Editor\Extensions\Collider2DExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\TileIdMath.cs">
-      <Link>Editor\TileIdMath.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\SuperMapExtensions.cs">
-      <Link>Editor\Extensions\SuperMapExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\TypeExtensions.cs">
-      <Link>Editor\Extensions\TypeExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\CustomEditors\SuperWorldEditor.cs">
-      <Link>Editor\CustomEditors\SuperWorldEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TsxAssetImporter.cs">
-      <Link>Editor\Importers\TsxAssetImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\SuperImporterEditor.cs">
-      <Link>Editor\Importers\SuperImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\CustomEditors\SuperColliderComponentEditor.cs">
-      <Link>Editor\CustomEditors\SuperColliderComponentEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\Mesh.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Mesh.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Helpers\NamedColors.cs">
-      <Link>Editor\Helpers\NamedColors.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\CustomEditors\SuperMapEditor.cs">
-      <Link>Editor\CustomEditors\SuperMapEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\WorldAssetImporter.cs">
-      <Link>Editor\Importers\WorldAssetImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\Tileset\TilesetAssetResolver.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolver.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\SuperTileExtensions.cs">
-      <Link>Editor\Extensions\SuperTileExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Math\ColliderFactoryIsometric.cs">
-      <Link>Editor\Math\ColliderFactoryIsometric.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\MultiValueDictionary.cs">
-      <Link>Editor\ThirdParty\MultiValueDictionary.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Tiles\BadTileSpriteProvider.cs">
-      <Link>Editor\Tiles\BadTileSpriteProvider.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\LayerSorterHelper.cs">
-      <Link>Editor\Importers\LayerSorterHelper.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TmxAssetImporter.GroupLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.GroupLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\CollisionObjectExtensions.cs">
-      <Link>Editor\Extensions\CollisionObjectExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Windows\SuperPackageExport.cs">
-      <Link>Editor\Windows\SuperPackageExport.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\StreamExtensions.cs">
-      <Link>Editor\Extensions\StreamExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\XmlExtensions.cs">
-      <Link>Editor\Extensions\XmlExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Postprocessors\AssetDependencies.cs">
-      <Link>Editor\Postprocessors\AssetDependencies.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TxAssetImporter.cs">
-      <Link>Editor\Importers\TxAssetImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\PriorityQueue.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\PriorityQueue.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Postprocessors\TiledAssetDependencies.cs">
-      <Link>Editor\Postprocessors\TiledAssetDependencies.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\ByteExtensions.cs">
-      <Link>Editor\Extensions\ByteExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\ComposeConvexPolygons.cs">
-      <Link>Editor\Collision\Geometry\ComposeConvexPolygons.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\Math.cs">
-      <Link>Editor\Collision\Geometry\Math.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\Dict.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Dict.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\Tess.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Tess.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\LayerIgnoreMode.cs">
-      <Link>Editor\LayerIgnoreMode.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\DataEncoding.cs">
-      <Link>Editor\DataEncoding.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetTypes\SuperAssetTileset.cs">
-      <Link>Editor\AssetTypes\SuperAssetTileset.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TmxAssetImporter.TileLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.TileLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetTypes\SuperAssetWorld.cs">
-      <Link>Editor\AssetTypes\SuperAssetWorld.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Windows\RecursiveAssetDependencyTracker.cs">
-      <Link>Editor\Windows\RecursiveAssetDependencyTracker.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Path\ChDir.cs">
-      <Link>Editor\Path\ChDir.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\Tileset\TilesetLoader.cs">
-      <Link>Editor\Loaders\Tileset\TilesetLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs">
-      <Link>Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\PolygonEdgeGroup.cs">
-      <Link>Editor\Collision\Geometry\PolygonEdgeGroup.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TmxAssetImporter.ImageLayer.cs">
-      <Link>Editor\Importers\TmxAssetImporter.ImageLayer.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\SuperGroupLayerLoader.cs">
-      <Link>Editor\Loaders\SuperGroupLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Helpers\UniqueNameifier.cs">
-      <Link>Editor\Helpers\UniqueNameifier.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\SuperLayerExtensions.cs">
-      <Link>Editor\Extensions\SuperLayerExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ThirdParty\LibTessDotNet\Geom.cs">
-      <Link>Editor\ThirdParty\LibTessDotNet\Geom.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\CollisionClipper.cs">
-      <Link>Editor\Collision\CollisionClipper.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\TilePolygonCollection.cs">
-      <Link>Editor\Collision\TilePolygonCollection.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\CollisionClipperKey.cs">
-      <Link>Editor\Collision\CollisionClipperKey.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TmxAssetImporter.cs">
-      <Link>Editor\Importers\TmxAssetImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\PolygonEdge.cs">
-      <Link>Editor\Collision\Geometry\PolygonEdge.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetTypes\SuperAssetSettings.cs">
-      <Link>Editor\AssetTypes\SuperAssetSettings.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\SuperImageLayerLoader.cs">
-      <Link>Editor\Loaders\SuperImageLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Settings\ST2USettingsProvider.cs">
-      <Link>Editor\Settings\ST2USettingsProvider.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\SuperImporter.cs">
-      <Link>Editor\Importers\SuperImporter.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\CollisionBuilder.cs">
-      <Link>Editor\Collision\CollisionBuilder.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AnimationBuilder.cs">
-      <Link>Editor\AnimationBuilder.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Postprocessors\SuperTexturePostprocessor.cs">
-      <Link>Editor\Postprocessors\SuperTexturePostprocessor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Properties\CustomObjectType.cs">
-      <Link>Editor\Properties\CustomObjectType.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Extensions\GameObjectExtensions.cs">
-      <Link>Editor\Extensions\GameObjectExtensions.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\CompositionPolygon.cs">
-      <Link>Editor\Collision\Geometry\CompositionPolygon.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TxAssetImporterEditor.cs">
-      <Link>Editor\Importers\TxAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\ObjectTemplate.cs">
-      <Link>Editor\ObjectTemplate.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\AssetPath.cs">
-      <Link>Editor\AssetPath.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Importers\TsxAssetImporterEditor.cs">
-      <Link>Editor\Importers\TsxAssetImporterEditor.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\DataCompression.cs">
-      <Link>Editor\DataCompression.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Collision\Geometry\PolylineReduction.cs">
-      <Link>Editor\Collision\Geometry\PolylineReduction.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\CustomEditors\ColliderGizmos.cs">
-      <Link>Editor\CustomEditors\ColliderGizmos.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Math\ColliderFactoryOrthogonal.cs">
-      <Link>Editor\Math\ColliderFactoryOrthogonal.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Loaders\SuperObjectLayerLoader.cs">
-      <Link>Editor\Loaders\SuperObjectLayerLoader.cs</Link>
-    </Compile>
-    <Compile Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\Helpers\ReadOnlyPropertyDrawer.cs">
-      <Link>Editor\Helpers\ReadOnlyPropertyDrawer.cs</Link>
-    </Compile>
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\CustomImporters\CustomTmxImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetMap.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\DrawOrder.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\ImporterConstants.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\SuperLayerLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Settings\ST2USettings.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\WorldAssetImporterEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Config\SuperTiled2Unity_Config.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Settings\LayerMaterialMatch.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Exceptions\CustomImporterException.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Math\PolygonUtils.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TiledAssetImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Tiles\BadTileTextures.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\CustomPropertyLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\PriorityHeap.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\GUI\GuiScopedBackgroundColor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\MeshUtils.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverTexture.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Postprocessors\SuperAssetDependencyPostprocessor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverError.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.ObjectLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\StringConstants.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\RectUtil.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetTemplate.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Errors\ImportErrorsEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverAseprite.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\SortingMode.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Settings\TypePrefabReplacement.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\SuperTileLayerLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\clipper.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TilesetAtlasImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\AppDomainExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Sweep.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporterEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\GUI\GuiScopedIndent.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TiledAssetImporterEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\StringExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Attributes\AutoCustomTmxImporterAttribute.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\TilePolygon.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\GlobalTileDatabase.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Settings\CustomPropertiesWindow.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\RendererSorter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAsset.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\CustomPropertyExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Icons\SuperIcons.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\CompositeCollider2DExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\SuperImportContext.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\Triangulator.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Math\ColliderFactory.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\Collider2DExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\TileIdMath.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\SuperMapExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\TypeExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\CustomEditors\SuperWorldEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TsxAssetImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\SuperImporterEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\CustomEditors\SuperColliderComponentEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Mesh.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Helpers\NamedColors.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\CustomEditors\SuperMapEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\WorldAssetImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolver.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\SuperTileExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Math\ColliderFactoryIsometric.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\MultiValueDictionary.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Tiles\BadTileSpriteProvider.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\LayerSorterHelper.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.GroupLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\CollisionObjectExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Windows\SuperPackageExport.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\StreamExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\XmlExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Postprocessors\AssetDependencies.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TxAssetImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\PriorityQueue.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Postprocessors\TiledAssetDependencies.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\ByteExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\ComposeConvexPolygons.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\Math.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Dict.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Tess.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\LayerIgnoreMode.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\DataEncoding.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetTileset.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.TileLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetWorld.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Windows\RecursiveAssetDependencyTracker.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Path\ChDir.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\Tileset\TilesetAssetResolverFactory.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolygonEdgeGroup.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.ImageLayer.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\SuperGroupLayerLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Helpers\UniqueNameifier.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\SuperLayerExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ThirdParty\LibTessDotNet\Geom.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\CollisionClipper.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\TilePolygonCollection.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\CollisionClipperKey.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TmxAssetImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolygonEdge.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetTypes\SuperAssetSettings.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\SuperImageLayerLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Settings\ST2USettingsProvider.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\SuperImporter.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\CollisionBuilder.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AnimationBuilder.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Postprocessors\SuperTexturePostprocessor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Properties\CustomObjectType.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Extensions\GameObjectExtensions.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\CompositionPolygon.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TxAssetImporterEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\ObjectTemplate.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\AssetPath.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Importers\TsxAssetImporterEditor.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\DataCompression.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Collision\Geometry\PolylineReduction.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\CustomEditors\ColliderGizmos.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Math\ColliderFactoryOrthogonal.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Loaders\SuperObjectLayerLoader.cs" />
+    <Compile Include="Packages\com.seanba.super-tiled2unity\Editor\Helpers\ReadOnlyPropertyDrawer.cs" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="L:\Project\Game\Unity\RhythmShooting\SuperTiled2\Editor\seanba.super-tiled2unity.Editor.asmdef">
-      <Link>Editor\seanba.super-tiled2unity.Editor.asmdef</Link>
-    </None>
+    <None Include="Packages\com.seanba.super-tiled2unity\Editor\seanba.super-tiled2unity.Editor.asmdef" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -778,8 +534,16 @@
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.8\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Sirenix.Reflection.Editor">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Reflection.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
       <HintPath>Library\PackageCache\com.unity.collections@1.2.4\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="unityplastic">
@@ -788,6 +552,14 @@
     </Reference>
     <Reference Include="Unity.Plastic.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@2.6.0\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Serialization.Config">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Serialization.Config.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Editor">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.OdinInspector.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Plastic.Newtonsoft.Json">
@@ -802,8 +574,20 @@
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.8\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.OdinInspector.Attributes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Utilities.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.8\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Sirenix.Utilities.Editor">
+      <HintPath>Assets\Plugins\Sirenix\Assemblies\Sirenix.Utilities.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.TextureAssets">
@@ -1341,7 +1125,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="SuperTiled2Unity.csproj">
-      <Project>{7CEB0733-FB2C-60C7-BAA5-488C1E43F39F}</Project>
+      <Project>{9DBF29E8-0E94-003E-A257-B5F38A802D0E}</Project>
       <Name>SuperTiled2Unity</Name>
     </ProjectReference>
   </ItemGroup>

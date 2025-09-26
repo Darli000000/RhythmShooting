@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Bullet
   - BuildingMask
+  - Enemy
   layers:
   - Default
   - TransparentFX
@@ -14,10 +15,10 @@ TagManager:
   - Water
   - UI
   - Post Processing
-  - 
-  - 
-  - 
-  - 
+  - Bullet
+  - Hero
+  - Obstacle
+  - Enemy
   - 
   - 
   - 

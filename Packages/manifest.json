@@ -1,12 +1,16 @@
 {
   "dependencies": {
-    "com.seanba.super-tiled2unity": "file:C:/Users/Abc81/Downloads/com.seanba.super-tiled2unity",
+    "com.h8man.2d.navmeshplus": "file:./com.h8man.2d.navmeshplus",
+    "com.seanba.super-tiled2unity": "file:./com.seanba.super-tiled2unity",
     "com.unity.ai.navigation": "1.1.7",
     "com.unity.cinemachine": "2.10.4",
     "com.unity.collab-proxy": "2.6.0",
     "com.unity.feature.2d": "2.0.1",
+    "com.unity.feature.characters-animation": "1.0.0",
+    "com.unity.feature.worldbuilding": "1.0.1",
     "com.unity.ide.visualstudio": "2.0.23",
     "com.unity.ide.vscode": "1.2.5",
+    "com.unity.inputsystem": "1.14.2",
     "com.unity.render-pipelines.universal": "14.0.12",
     "com.unity.textmeshpro": "3.0.9",
     "com.unity.timeline": "1.7.7",

@@ -15,9 +15,21 @@ public abstract class Character : MonoBehaviour
         currentHealth = maxHealth;
     }
 
-    public abstract void Move(Vector2 direction);
-    public abstract void TakeDamage(float amount);
-    public abstract void Attack();
-    public abstract void UseSkill();
+    public virtual void Move(Vector2 direction)
+    {
+
+    }
+    public virtual void TakeDamage(float amount)
+    {
+
+    }
+    public virtual void Attack()
+    {
+
+    }
+    public virtual void UseSkill()
+    {
+
+    }
 
 }
