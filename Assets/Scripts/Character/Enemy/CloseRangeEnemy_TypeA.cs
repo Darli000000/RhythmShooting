@@ -127,7 +127,7 @@ public class CloseRangeEnemy_TypeA : Character, IExpert
 
         // 注册Rhythm Functions
         GameManager.OnMusicAction += SetOnBeatParam;
-        RhythmController.Instance.AddCallback(gameObject, "SetOnBeatParam", AkCallbackType.AK_MusicSyncBeat);
+        //RhythmController.Instance.AddCallback(gameObject, "SetOnBeatParam", AkCallbackType.AK_MusicSyncBeat);
 
         /* ------ 构建行为树 ------ */
         tree = new BehaviourTree("CloseRangeEnemy_TypeA");

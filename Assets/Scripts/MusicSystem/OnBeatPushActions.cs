@@ -30,9 +30,20 @@ public class OnBeatPushActions : MonoBehaviour
     //////////////////////////////////////////////////////////////////////////////////////// FUNCTIONS
     public void Start()
     {
-        GameManager.OnMusicAction += PushActions;
-        RhythmController.Instance.AddCallback(gameObject, "PushActions", AkCallbackType.AK_MusicSyncBeat);
+        //GameManager.OnMusicAction += PushActions;
+
+        // 先不使用这个动态注册
+        //RhythmController.Instance.AddCallback(gameObject, "PushActions", AkCallbackType.AK_MusicSyncBeat);
         Modifications.ScaleOriginal = transform.localScale;
+    }
+
+    private void Update()
+    {
+        // 自己通过RhythmController进行回调
+        if (RhythmController.Instance.OnBeatParam)
+        {
+            PushActions();
+        }
     }
 
     public void PushActions()

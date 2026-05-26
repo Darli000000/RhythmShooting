@@ -1423,9 +1423,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 442557237}
+  - component: {fileID: 442557234}
   - component: {fileID: 442557236}
   - component: {fileID: 442557235}
-  - component: {fileID: 442557234}
   m_Layer: 0
   m_Name: MusicController
   m_TagString: Untagged
@@ -1440,7 +1440,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 442557233}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3eccefb6f16f6774d9ff898b093c848c, type: 3}
   m_Name: 
@@ -1500,6 +1500,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 249ed8947a8c018499a8bd2e0c8757cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  MusicEvent:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 5b10398efbe2fc74c8314695f9043cc8, type: 2}
   bpm: 105
   JudgeThreshold: 0.15
 --- !u!4 &442557237
@@ -1839,7 +1843,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: -4
   far clip plane: 1000
   field of view: 60
   orthographic: 1
@@ -2558,7 +2562,7 @@ MonoBehaviour:
   m_Lens:
     FieldOfView: 60
     OrthographicSize: 10
-    NearClipPlane: 0.3
+    NearClipPlane: -4
     FarClipPlane: 1000
     Dutch: 0
     ModeOverride: 0

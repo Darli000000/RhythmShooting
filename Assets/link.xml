@@ -1,0 +1,8 @@
+<linker>
+  <!-- 保留 Wwise 插件的 managed assembly（最保守） -->
+  <assembly fullname="WwiseUnity" preserve="all" />
+  <assembly fullname="AkAudio" preserve="all" />
+  <assembly fullname="AkSoundEngine" preserve="all" />
+  <!-- 如果你的脚本仍在默认程序集（无 asmdef），保留脚本程序集所有内容（排查用） -->
+  <assembly fullname="Assembly-CSharp" preserve="all" />
+</linker>

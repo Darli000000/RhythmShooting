@@ -5,11 +5,15 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityServiceLocator;
 using static AkEvent;
+//using static UnityEditor.EditorApplication;
 
 public class RhythmController : MonoBehaviour
 {
     // 单例模式，获取静态成员属性，即节奏控制器对象
     public static RhythmController Instance { get; private set; }
+
+    // Wwise MusicEvent, 回调函数注册方案2
+    public AK.Wwise.Event MusicEvent;
 
     // Wwise中用于控制音乐的主要组件
     AkEvent akEvent;
@@ -38,6 +42,9 @@ public class RhythmController : MonoBehaviour
     //float songPosition = 0.0f;
     // 歌曲上一帧的位置
     //private float lastFrameSongTime = 0.0f;
+
+    // 当前帧为节拍跳动拍的标志字段
+    public bool OnBeatParam { get; private set; }
 
     // 当前歌曲位置（以节拍为单位，从0开始）
     int songPositionInBeats = 0;
@@ -98,6 +105,9 @@ public class RhythmController : MonoBehaviour
         // 设置静态实例对象为this
         Instance = this;
 
+        // 设置on beat为false 
+        OnBeatParam = false;
+
         akEvent = GetComponent<AkEvent>();
         if (akEvent != null)
             akEvent.useCallbacks = true;
@@ -113,12 +123,21 @@ public class RhythmController : MonoBehaviour
         GameManager.OnMusicAction += BeatStepForward;
 
         /* ---- 向AkEvent注册注册相关节奏Action ---- */
-        AddCallback(gameObject, "BeatStepForward", AkCallbackType.AK_MusicSyncBeat);
+        // error：不要用这个函数动态添加
+        //AddCallback(gameObject, "BeatStepForward", AkCallbackType.AK_MusicSyncBeat);
+
+        MusicEvent.Post(gameObject, (uint)AkCallbackType.AK_MusicSyncBeat, CallbackFunction);
 
 
         // 计算每拍的时间间隔（以秒为单位）
         beatInterval = 60.0f / bpm;
 
+    }
+
+    void CallbackFunction(object in_cookie, AkCallbackType in_type, object in_info)
+    {
+        // 在这里触发节拍相关逻辑，例如：
+        GameManager.PushRhythmAction();
     }
 
 
@@ -166,6 +185,12 @@ public class RhythmController : MonoBehaviour
         //lastFrameSongTime = songPosition;
     }
 
+    private void LateUpdate()
+    {
+        // 每一帧结束都要清除beat标志位
+        OnBeatParam = false;
+    }
+
 
     // 回调函数，在wwise触发节拍上的回调事件时调用
     public void BeatStepForward()
@@ -175,31 +200,9 @@ public class RhythmController : MonoBehaviour
 
         songPositionInBeats++;
         timeSinceLastBeat = 0;
+        OnBeatParam = true;
     }
 
-
-
-    // 判断最后一个音符是否在判定范围内
-    public bool CanLaunch()
-    {
-        /*if (currentNotes[0].Count <= 0)
-        {
-            return false;
-        }
-
-        Image note = currentNotes[1][0];
-
-        RectTransform childRectTransform = note.GetComponent<RectTransform>();
-        Vector2 pos = childRectTransform.anchoredPosition;
-
-        if (pos.x <= noteValidRange)
-            return true;
-        else
-            return false;*/
-
-        return false;
-
-    }
 
     // 调用此函数即代表执行了节奏Action
     public bool RhythmActionAvailablityCheck()
